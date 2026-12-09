@@ -22,6 +22,7 @@ A curated collection of English learning resources, tools, and materials for lan
 - [YouGlish](https://youglish.com/) – Learn pronunciation from real YouTube videos.
 - [WinkLingo](https://winklingo.com/en) – Learn real English from movie clips. Search a phrase and hear it in a real scene.
 - [YouTongue](https://youtongue.me/) – Hear any English word or phrase said by real people in short YouTube clips (US, UK and Australian accents), plus a daily dictation from real speech that's free with an account.
+- [Accent Test](https://accent-test.com/) – Read English aloud for 30 seconds for a 0–100 pronunciation score and accent similarity across 14 groups. The test and full report are free; Google or email sign-in is required to view the report.
 
 ## 📖 Reading Materials by Topic
 
