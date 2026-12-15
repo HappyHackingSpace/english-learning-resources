@@ -44,3 +44,4 @@ A curated collection of English learning resources, tools, and materials for lan
 - [WordMeadow English themes](https://wordmeadow.app/learn/english/from/spanish/themes) – Visual English vocabulary theme cards grouped by everyday topics.
 - [GetYouTubeTranscript](https://getyoutubetranscript.com/) – Read the timestamped transcript of any English YouTube video while you watch, search it, and download it for vocabulary or dictation practice.
 - [Angrezo](https://angrezo.com/) – Free English course and tools with Hindi explanations: an interactive tense chart, sentence corrector, typing test and 55 everyday conversations with studio-voice videos. No login.
+- [Kamo](https://kamo.school/en/) – iOS and Android app with an A1–C1 English course that explains grammar in Ukrainian, Polish, Czech or Slovak; story lessons, illustrated vocabulary with audio and spaced-repetition review. Free core course, optional Pro plan for AI speaking practice.
