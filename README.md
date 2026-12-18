@@ -1,5 +1,7 @@
 # English Learning Resources
 
+English · [Kurmancî](README.kmr.md)
+
 A curated collection of English learning resources, tools, and materials for language enthusiasts.
 
 ## 📚 Dictionaries & Translation Tools
