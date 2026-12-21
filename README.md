@@ -45,3 +45,4 @@ A curated collection of English learning resources, tools, and materials for lan
 - [GetYouTubeTranscript](https://getyoutubetranscript.com/) – Read the timestamped transcript of any English YouTube video while you watch, search it, and download it for vocabulary or dictation practice.
 - [Angrezo](https://angrezo.com/) – Free English course and tools with Hindi explanations: an interactive tense chart, sentence corrector, typing test and 55 everyday conversations with studio-voice videos. No login.
 - [Lingo Arena](https://lingo-arena.com) – AI language-learning app for English and French (CEFR A1–C2) and Japanese (JLPT N5–N1), with level-matched vocabulary and grammar practice and a knowledge-point explanation for every question.
+- [lingoXpress](https://www.lingoxpress.com/) – Free browser games for English vocabulary and spelling, with instructions in Portuguese, Spanish, Turkish, Chinese and other languages.
