@@ -47,3 +47,7 @@ A curated collection of English learning resources, tools, and materials for lan
 - [Lingo Arena](https://lingo-arena.com) – AI language-learning app for English and French (CEFR A1–C2) and Japanese (JLPT N5–N1), with level-matched vocabulary and grammar practice and a knowledge-point explanation for every question.
 - [Gramaro](https://gramaro.io/) – English grammar topics from beginner to advanced, each with a simple explanation, examples and exercises. For speakers of Ukrainian, Russian, German, Spanish, French, Italian, Dutch and Portuguese. Web, iOS and Android. You can start the exercises for free; Premium adds more.
 - [English Tests](https://english-tests.com/) – Grammar topics with tests (A1–C2), reading and listening in British and American English, vocabulary with pictures and audio, a free level test and 70+ games, including team games for classes. Free core content, optional Premium.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=HappyHackingSpace/english-learning-resources&type=Date)](https://star-history.com/#HappyHackingSpace/english-learning-resources&Date)
