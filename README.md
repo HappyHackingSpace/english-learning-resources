@@ -23,6 +23,7 @@ A curated collection of English learning resources, tools, and materials for lan
 - [WinkLingo](https://winklingo.com/en) – Learn real English from movie clips. Search a phrase and hear it in a real scene.
 - [YouTongue](https://youtongue.me/) – Hear any English word or phrase said by real people in short YouTube clips (US, UK and Australian accents), plus a daily dictation from real speech that's free with an account.
 - [Accent Test](https://accent-test.com/) – Read English aloud for 30 seconds for a 0–100 pronunciation score and accent similarity across 14 groups. The test and full report are free; Google or email sign-in is required to view the report.
+- [Echo Grove](https://icodewoodsgames.github.io/echo-grove/?ref=github) – Browser game for Chinese-speaking beginners: hear a vowel in everyday words, then pick which word was played (sheep or ship?). Chapter 1 covers six vowels and is free without an account; later chapters are not open yet. Interface in Simplified Chinese only.
 
 ## 📖 Reading Materials by Topic
 
